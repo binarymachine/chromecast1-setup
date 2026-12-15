@@ -1,0 +1,10 @@
+# Fichiers de construction et cle jetable (build/cle-locale/) : jamais dans le depot.
+build/
+# Cles de signature et mots de passe : jamais dans le depot.
+*.jks
+*.keystore
+*.p12
+*.pem
+mot-de-passe*
+local.properties
+.DS_Store

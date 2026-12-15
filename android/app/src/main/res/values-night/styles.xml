@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme sombre quand le telephone est en mode sombre. -->
+    <style name="Theme.Cc1" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:colorPrimaryDark">@color/accent_fonce</item>
+        <item name="android:colorAccent">#4DB6AC</item>
+    </style>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English (default language). French: values-fr/strings.xml -->
+<resources>
+    <!-- Displayed name: change it here (and in values-fr) only. -->
+    <string name="app_name">Revive Cast</string>
+    <string name="app_name_essai">Revive Cast (test)</string>
+    <string name="non_officiel">Sets up the Wi-Fi of a 1st generation Chromecast, which Google no longer supports. Unofficial app, not affiliated with Google. No Internet connection: the app only talks to the Chromecast, on its own Wi-Fi.</string>
+
+    <string name="oui">Yes</string>
+    <string name="non">No</string>
+    <string name="detail">Details: %1$s</string>
+
+    <string name="e1_titre">1. Setup screen</string>
+    <string name="e1_question">Does the TV show the Chromecast setup screen (with a name like \"ChromecastXXXX\")?</string>
+    <string name="e1_reset">First, reset the Chromecast:\n1. Leave it plugged into the TV and its power supply.\n2. Find the small button on the Chromecast.\n3. Hold the button down for at least 25 seconds, until the light blinks.\n4. Release it, then wait for the restart (one to two minutes).\nThe reset erases the settings stored in the device.</string>
+    <string name="e1_fait">Done, the setup screen is shown</string>
+
+    <string name="e2_titre">2. Connect to the Chromecast</string>
+    <string name="e2_texte_fenetre">The Chromecast broadcasts an open Wi-Fi named \"ChromecastXXXX\" (XXXX: digits shown on the TV). Android will show a list: pick your Chromecast. The phone keeps its mobile data for everything else.</string>
+    <string name="e2_fenetre">Connect to the Chromecast</string>
+    <string name="e2_manuel">I\'ll do it myself in the Wi-Fi settings</string>
+    <string name="e2_texte_manuel">Open the Wi-Fi settings, choose \"ChromecastXXXX\" (XXXX: digits shown on the TV), then come back here. Android may say \"No Internet\": that is expected, stay connected. If a VPN is on, turn it off.</string>
+    <string name="e2_reglages">Open Wi-Fi settings</string>
+    <string name="e2_attente">Waiting for the Chromecast Wi-Fi…</string>
+    <string name="e2_continuer">Done, continue</string>
+    <string name="e2_pas_de_wifi">No Wi-Fi connection found. First connect the phone to \"ChromecastXXXX\".</string>
+    <string name="e2_fenetre_echec">Android could not connect to the Chromecast Wi-Fi, or the request was cancelled. Check that Wi-Fi is on and try again, or do it yourself in the Wi-Fi settings.</string>
+    <string name="e2_contact">Contacting the Chromecast (attempt %1$d of %2$d)…</string>
+    <string name="e2_repli">TLS handshake refused: trying again in a mode compatible with older devices.</string>
+    <string name="e2_injoignable">The Chromecast does not answer. Check that the phone is connected to \"ChromecastXXXX\" (not to your usual network), that no VPN is on, and that the TV still shows the setup screen.</string>
+    <string name="e2_pas_de_cle">The Chromecast answers but gives no public key: the password cannot be encrypted. Try a reset (button held 25 seconds), then start again.</string>
+    <string name="e2_cle_illisible">The Chromecast public key cannot be read (%1$s).</string>
+    <string name="e2_reseau_perdu">The connection to the Chromecast Wi-Fi was lost. Start again.</string>
+    <string name="reessayer">Try again</string>
+
+    <string name="e3_titre">3. Name</string>
+    <string name="e3_repond">The Chromecast answers.</string>
+    <string name="e3_nom_actuel">Current name: %1$s</string>
+    <string name="e3_version">Software version: %1$s</string>
+    <string name="e3_indication">Name to give to the Chromecast</string>
+
+    <string name="e4_titre">4. Wi-Fi network</string>
+    <string name="e4_recherche">The Chromecast is looking for Wi-Fi networks (about 8 seconds)…</string>
+    <string name="e4_liste">Networks seen by the Chromecast (it only sees 2.4 GHz Wi-Fi). Pick yours:</string>
+    <string name="e4_aucun">No network found. Move the box closer, check that it uses 2.4 GHz, then search again.</string>
+    <string name="e4_rechercher">Search again</string>
+    <string name="e4_echec">The network search failed.</string>
+    <string name="e4_format">Unexpected answer from the Chromecast.</string>
+    <string name="e4_limites">Hidden networks and networks without a password are not supported.</string>
+
+    <string name="e5_titre">5. Password</string>
+    <string name="e5_indication">Password of \"%1$s\"</string>
+    <string name="e5_afficher">Show</string>
+    <string name="e5_masquer">Hide</string>
+    <string name="e5_note">The password is encrypted with the Chromecast key before sending. It is never saved.</string>
+    <string name="envoyer">Send to the Chromecast</string>
+    <string name="e5_vide">Type the network password. Networks without a password are not supported.</string>
+    <string name="e5_trop_long">Password too long for the Chromecast key (%1$d bytes at most).</string>
+    <string name="envoi_en_cours">Sending the name, the network and the encrypted password…</string>
+    <string name="envoi_refus">The Chromecast refused the setup.</string>
+    <string name="envoi_nom_non_confirme">Warning: the new name was not confirmed. The Wi-Fi setup was sent anyway.</string>
+
+    <string name="e6_titre">6. Done</string>
+    <string name="e6_texte">Setup accepted by the Chromecast. Wait one to two minutes: it connects to \"%1$s\" and its Wi-Fi \"ChromecastXXXX\" disappears.\nOn the TV, the setup screen should give way to the Chromecast home screen with its name. If the setup screen comes back, the network or the password was wrong: start again.\nTo cast, the phone must be on the same network.</string>
+    <string name="e6_texte_manuel">Now reconnect the phone to your usual Wi-Fi.</string>
+    <string name="e6_verifier">Check: look for the Chromecast on my network</string>
+    <string name="e6_recherche">Searching for 8 seconds…</string>
+    <string name="recommencer">Start again</string>
+
+    <string name="v_trouve">Chromecast found: \"%1$s\" (model: %2$s), IP address %3$s. It is connected to the network.</string>
+    <string name="v_autres">Other cast devices seen on the network (these are not Chromecasts):</string>
+    <string name="v_aucun_mais_autres">No Chromecast answered, although the search works (other devices answered). The Chromecast may be off, still starting, or on another network. Wait a minute and check again, or look at the TV.</string>
+    <string name="v_aucun">No Chromecast answered. This does not mean the setup failed: the phone may not be back on your network yet, or the network blocks the search (guest Wi-Fi, device isolation). Easiest check: look at the TV.</string>
+    <string name="v_erreur">Search impossible (%1$s).</string>
+
+    <string name="details_tls">Details: %1$s, %2$s</string>
+    <string name="details_compatible">compatible mode (old device)</string>
+</resources>

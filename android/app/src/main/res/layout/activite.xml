@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Écran unique : les étapes apparaissent l'une après l'autre. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/defilement"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Texte"
+            android:layout_marginTop="4dp"
+            android:text="@string/non_officiel"
+            android:textColor="@color/discret"
+            android:textSize="14sp" />
+
+        <!-- 1. Écran de configuration -->
+        <TextView style="@style/Etape" android:text="@string/e1_titre" />
+        <TextView style="@style/Texte" android:text="@string/e1_question" />
+        <LinearLayout
+            android:id="@+id/e1_boutons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/e1_oui"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/oui"
+                android:textAllCaps="false"
+                android:textSize="16sp" />
+            <Button
+                android:id="@+id/e1_non"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/non"
+                android:textAllCaps="false"
+                android:textSize="16sp" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/e1_reset"
+            style="@style/Texte"
+            android:text="@string/e1_reset"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/e1_fait"
+            style="@style/Bouton"
+            android:text="@string/e1_fait"
+            android:visibility="gone" />
+
+        <!-- 2. Se connecter à la Chromecast -->
+        <LinearLayout
+            android:id="@+id/etape2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView style="@style/Etape" android:text="@string/e2_titre" />
+            <TextView
+                android:id="@+id/e2_texte"
+                style="@style/Texte"
+                android:text="@string/e2_texte_fenetre" />
+            <Button
+                android:id="@+id/e2_fenetre"
+                style="@style/Bouton"
+                android:text="@string/e2_fenetre" />
+            <Button
+                android:id="@+id/e2_manuel"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/e2_manuel"
+                android:textAllCaps="false" />
+            <Button
+                android:id="@+id/e2_reglages"
+                style="@style/Bouton"
+                android:text="@string/e2_reglages"
+                android:visibility="gone" />
+            <Button
+                android:id="@+id/e2_continuer"
+                style="@style/Bouton"
+                android:text="@string/e2_continuer"
+                android:visibility="gone" />
+            <ProgressBar
+                android:id="@+id/e2_progres"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                android:visibility="gone" />
+            <TextView
+                android:id="@+id/e2_etat"
+                style="@style/Texte"
+                android:visibility="gone" />
+            <Button
+                android:id="@+id/e2_reessayer"
+                style="@style/Bouton"
+                android:text="@string/reessayer"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- 3. Nom -->
+        <LinearLayout
+            android:id="@+id/etape3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView style="@style/Etape" android:text="@string/e3_titre" />
+            <TextView
+                android:id="@+id/e3_info"
+                style="@style/Texte" />
+            <EditText
+                android:id="@+id/e3_nom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/e3_indication"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences|textNoSuggestions"
+                android:maxLength="64"
+                android:singleLine="true" />
+        </LinearLayout>
+
+        <!-- 4. Réseau Wi-Fi -->
+        <LinearLayout
+            android:id="@+id/etape4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView style="@style/Etape" android:text="@string/e4_titre" />
+            <TextView
+                android:id="@+id/e4_etat"
+                style="@style/Texte" />
+            <ProgressBar
+                android:id="@+id/e4_progres"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                android:visibility="gone" />
+            <RadioGroup
+                android:id="@+id/e4_liste"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+            <TextView
+                style="@style/Texte"
+                android:text="@string/e4_limites"
+                android:textColor="@color/discret"
+                android:textSize="14sp" />
+            <Button
+                android:id="@+id/e4_rechercher"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/e4_rechercher"
+                android:textAllCaps="false"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- 5. Mot de passe -->
+        <LinearLayout
+            android:id="@+id/etape5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView style="@style/Etape" android:text="@string/e5_titre" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <!-- Jamais enregistré : pas d'état sauvegardé, pas d'autoremplissage, pas de suggestions. -->
+                <EditText
+                    android:id="@+id/e5_mdp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:importantForAutofill="noExcludeDescendants"
+                    android:inputType="textPassword|textNoSuggestions"
+                    android:saveEnabled="false"
+                    android:singleLine="true" />
+                <Button
+                    android:id="@+id/e5_voir"
+                    style="?android:attr/borderlessButtonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="96dp"
+                    android:text="@string/e5_afficher"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+            <TextView
+                style="@style/Texte"
+                android:text="@string/e5_note"
+                android:textColor="@color/discret"
+                android:textSize="14sp" />
+            <Button
+                android:id="@+id/envoyer"
+                style="@style/Bouton"
+                android:layout_marginTop="8dp"
+                android:text="@string/envoyer" />
+            <ProgressBar
+                android:id="@+id/e5_progres"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                android:visibility="gone" />
+            <TextView
+                android:id="@+id/e5_etat"
+                style="@style/Texte"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- 6. Fin -->
+        <LinearLayout
+            android:id="@+id/etape6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView style="@style/Etape" android:text="@string/e6_titre" />
+            <TextView
+                android:id="@+id/e6_texte"
+                style="@style/Texte" />
+            <Button
+                android:id="@+id/e6_verifier"
+                style="@style/Bouton"
+                android:text="@string/e6_verifier" />
+            <ProgressBar
+                android:id="@+id/e6_progres"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                android:visibility="gone" />
+            <TextView
+                android:id="@+id/e6_resultat"
+                style="@style/Texte"
+                android:visibility="gone" />
+            <Button
+                android:id="@+id/recommencer"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/recommencer"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textColor="@color/discret"
+            android:textIsSelectable="true"
+            android:textSize="12sp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

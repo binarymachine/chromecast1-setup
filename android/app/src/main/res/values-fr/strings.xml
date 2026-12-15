@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Français (tutoiement). Anglais : values/strings.xml -->
+<resources>
+    <!-- Nom affiché : à changer ici (et dans values) seulement. -->
+    <string name="app_name">Seconde vie Cast</string>
+    <string name="app_name_essai">Seconde vie Cast (essai)</string>
+    <string name="non_officiel">Règle le Wi-Fi d\'une Chromecast de 1re génération, que Google ne prend plus en charge. Application non officielle, sans lien avec Google. Aucune connexion à Internet : l\'application ne parle qu\'à la Chromecast, sur son propre Wi-Fi.</string>
+
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+    <string name="detail">Détail : %1$s</string>
+
+    <string name="e1_titre">1. Écran de configuration</string>
+    <string name="e1_question">La télé affiche-t-elle l\'écran de configuration de la Chromecast (avec un nom du type « ChromecastXXXX ») ?</string>
+    <string name="e1_reset">Il faut d\'abord remettre la Chromecast à zéro :\n1. Laisse-la branchée à la télé et à son alimentation.\n2. Repère le petit bouton sur la Chromecast.\n3. Garde ce bouton appuyé au moins 25 secondes, jusqu\'à ce que le voyant clignote.\n4. Relâche, puis attends le redémarrage (une à deux minutes).\nLa remise à zéro efface les réglages enregistrés dans l\'appareil.</string>
+    <string name="e1_fait">C\'est fait, l\'écran est affiché</string>
+
+    <string name="e2_titre">2. Se connecter à la Chromecast</string>
+    <string name="e2_texte_fenetre">La Chromecast diffuse un Wi-Fi sans mot de passe nommé « ChromecastXXXX » (XXXX = des chiffres affichés sur la télé). Android va afficher une liste : touche ta Chromecast. Le téléphone garde ses données mobiles pour tout le reste.</string>
+    <string name="e2_fenetre">Se connecter à la Chromecast</string>
+    <string name="e2_manuel">Je le fais moi-même dans le réglage Wi-Fi</string>
+    <string name="e2_texte_manuel">Ouvre le réglage Wi-Fi, choisis « ChromecastXXXX » (XXXX = des chiffres affichés sur la télé), puis reviens ici. Android peut dire « Pas d\'accès à Internet » : c\'est normal, reste connecté. Si un VPN est actif, coupe-le.</string>
+    <string name="e2_reglages">Ouvrir le réglage Wi-Fi</string>
+    <string name="e2_attente">En attente du Wi-Fi de la Chromecast…</string>
+    <string name="e2_continuer">C\'est fait, continuer</string>
+    <string name="e2_pas_de_wifi">Aucune connexion Wi-Fi trouvée. Connecte d\'abord le téléphone à « ChromecastXXXX ».</string>
+    <string name="e2_fenetre_echec">Android n\'a pas pu se connecter au Wi-Fi de la Chromecast, ou la demande a été annulée. Vérifie que le Wi-Fi est allumé et réessaie, ou fais-le toi-même dans le réglage Wi-Fi.</string>
+    <string name="e2_contact">Contact avec la Chromecast (essai %1$d sur %2$d)…</string>
+    <string name="e2_repli">Poignée de main TLS refusée : nouvel essai en mode compatible avec les anciens appareils.</string>
+    <string name="e2_injoignable">La Chromecast ne répond pas. Vérifie que le téléphone est bien connecté à « ChromecastXXXX » (et pas à ton réseau habituel), qu\'aucun VPN n\'est actif, et que la télé affiche toujours l\'écran de configuration.</string>
+    <string name="e2_pas_de_cle">La Chromecast répond, mais ne donne pas de clé publique : le mot de passe ne peut pas être chiffré. Essaie une remise à zéro (bouton appuyé 25 secondes), puis recommence.</string>
+    <string name="e2_cle_illisible">La clé publique de la Chromecast est illisible (%1$s).</string>
+    <string name="e2_reseau_perdu">La connexion au Wi-Fi de la Chromecast a été perdue. Recommence.</string>
+    <string name="reessayer">Réessayer</string>
+
+    <string name="e3_titre">3. Nom</string>
+    <string name="e3_repond">La Chromecast répond.</string>
+    <string name="e3_nom_actuel">Nom actuel : %1$s</string>
+    <string name="e3_version">Version du logiciel : %1$s</string>
+    <string name="e3_indication">Nom à donner à la Chromecast</string>
+
+    <string name="e4_titre">4. Réseau Wi-Fi</string>
+    <string name="e4_recherche">La Chromecast cherche les réseaux Wi-Fi (environ 8 secondes)…</string>
+    <string name="e4_liste">Réseaux vus par la Chromecast (elle ne voit que le Wi-Fi 2,4 GHz). Touche le tien :</string>
+    <string name="e4_aucun">Aucun réseau trouvé. Rapproche la box, vérifie qu\'elle diffuse en 2,4 GHz, puis cherche à nouveau.</string>
+    <string name="e4_rechercher">Chercher à nouveau</string>
+    <string name="e4_echec">La recherche des réseaux a échoué.</string>
+    <string name="e4_format">Réponse inattendue de la Chromecast.</string>
+    <string name="e4_limites">Les réseaux masqués et les réseaux sans mot de passe ne sont pas gérés.</string>
+
+    <string name="e5_titre">5. Mot de passe</string>
+    <string name="e5_indication">Mot de passe de « %1$s »</string>
+    <string name="e5_afficher">Afficher</string>
+    <string name="e5_masquer">Masquer</string>
+    <string name="e5_note">Le mot de passe est chiffré avec la clé de la Chromecast avant l\'envoi. Il n\'est jamais enregistré.</string>
+    <string name="envoyer">Envoyer à la Chromecast</string>
+    <string name="e5_vide">Tape le mot de passe du réseau. Les réseaux sans mot de passe ne sont pas gérés.</string>
+    <string name="e5_trop_long">Mot de passe trop long pour la clé de la Chromecast (%1$d octets au plus).</string>
+    <string name="envoi_en_cours">Envoi du nom, du réseau et du mot de passe chiffré…</string>
+    <string name="envoi_refus">La Chromecast a refusé la configuration.</string>
+    <string name="envoi_nom_non_confirme">Attention : le nouveau nom n\'a pas été confirmé. Le réglage du Wi-Fi a quand même été envoyé.</string>
+
+    <string name="e6_titre">6. Fin</string>
+    <string name="e6_texte">Configuration acceptée par la Chromecast. Attends une à deux minutes : elle se connecte à « %1$s » et son Wi-Fi « ChromecastXXXX » disparaît.\nSur la télé, l\'écran de configuration doit laisser la place à l\'écran d\'accueil de la Chromecast, avec son nom. Si l\'écran de configuration revient, le réseau ou le mot de passe n\'était pas le bon : recommence.\nPour diffuser, le téléphone doit être sur le même réseau.</string>
+    <string name="e6_texte_manuel">Reconnecte maintenant le téléphone à ton Wi-Fi habituel.</string>
+    <string name="e6_verifier">Vérifier : chercher la Chromecast sur mon réseau</string>
+    <string name="e6_recherche">Recherche pendant 8 secondes…</string>
+    <string name="recommencer">Recommencer</string>
+
+    <string name="v_trouve">Chromecast trouvée : « %1$s » (modèle : %2$s), adresse IP %3$s. Elle est connectée au réseau.</string>
+    <string name="v_autres">Autres appareils de diffusion vus sur le réseau (ce ne sont pas des Chromecast) :</string>
+    <string name="v_aucun_mais_autres">Aucune Chromecast n\'a répondu, alors que la recherche marche (d\'autres appareils ont répondu). La Chromecast est peut-être éteinte, encore en train de démarrer, ou sur un autre réseau. Attends une minute et vérifie à nouveau, ou regarde la télé.</string>
+    <string name="v_aucun">Aucune Chromecast n\'a répondu. Cela ne veut pas dire que la configuration a échoué : le téléphone n\'est peut-être pas encore revenu sur ton réseau, ou le réseau bloque la recherche (Wi-Fi invité, isolation des appareils). Le plus simple : regarde la télé.</string>
+    <string name="v_erreur">Recherche impossible (%1$s).</string>
+
+    <string name="details_tls">Détails : %1$s, %2$s</string>
+    <string name="details_compatible">mode compatible (ancien appareil)</string>
+</resources>

@@ -25,6 +25,13 @@ put on a Wi-Fi network anymore.
 A device that works should not be thrown away because its setup app has moved on. When a product
 leaves an app, a small standalone configurator should stay available. This is one.
 
+## Android app
+
+The folder [`android/`](android/) holds an Android app ("Revive Cast", « Seconde vie Cast » in French) that
+does the same setup from a phone, with its
+sources and a signed APK (`android/apk/`). So far it has been tested on emulators only, not yet on a
+real phone with a real Chromecast: see [android/README.md](android/README.md).
+
 ## What you need
 
 - Python 3.8 or newer. Nothing else to install.

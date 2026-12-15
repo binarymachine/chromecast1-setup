@@ -27,6 +27,13 @@ Un appareil qui marche ne devrait pas partir à la déchèterie parce que son ap
 configuration est passée à autre chose. Quand un produit sort d'une application, un petit
 configurateur autonome devrait rester disponible. En voici un.
 
+## Application Android
+
+Le dossier [`android/`](android/) contient une application Android, « Seconde vie Cast », qui fait la même configuration
+depuis un téléphone, avec ses sources et une APK signée (`android/apk/`). Pour l'instant elle n'a été
+essayée que sur des émulateurs, pas encore sur un vrai téléphone avec une vraie Chromecast : voir
+[android/LISEZMOI.md](android/LISEZMOI.md).
+
 ## Ce qu'il faut
 
 - Python 3.8 ou plus récent. Rien d'autre à installer : le script n'utilise que la
