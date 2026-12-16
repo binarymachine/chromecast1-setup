@@ -9,7 +9,8 @@ en charge la Chromecast de 1re génération.
 **Non officielle, sans lien avec Google.** Elle utilise l'interface locale de configuration de
 l'appareil, qui n'est pas documentée et reste sans garantie.
 
-**Pas encore essayée sur un vrai téléphone ni sur une vraie Chromecast.** Voir
+**Essayée sur un vrai téléphone avec une vraie Chromecast 1re génération** (Pixel 8a, Android 17,
+Chromecast remise à zéro avant) : la configuration a marché. Voir
 [Ce qui a été essayé](#ce-qui-a-été-essayé).
 
 ## Installer
@@ -70,8 +71,10 @@ elle reconnaît le réseau de la Chromecast à son adresse (192.168.255.x).
 - TLS 1.2 ou 1.3 d'abord ; si la poignée de main échoue, nouvel essai avec TLS 1.0/1.1 permis (anciens
   appareils). **Les Android récents ne permettent plus TLS 1.0/1.1** (vu sur un émulateur Android 17) :
   si une Chromecast ne parlait que TLS 1.0, il faudrait un téléphone plus ancien pour la configurer
-  (ça a marché sous Android 8.0). On ne sait pas quelle version de TLS parle le vrai appareil : la ligne
-  « Détails » le dira.
+  (ça a marché sous Android 8.0). La vraie Chromecast de l'essai a été configurée depuis un téléphone
+  Android 17 : cet appareil accepte donc une version de TLS que les Android récents parlent encore.
+  D'autres appareils ou versions de logiciel peuvent différer : la ligne « Détails » indique la version
+  utilisée.
 
 ## Limites
 
@@ -134,6 +137,10 @@ L'APK publiée vise toujours 192.168.255.249:8443.
 ## Ce qui a été essayé
 
 - **Sur l'ordinateur** : `tests.sh`, 30 bons, 0 mauvais.
+- **Vrai téléphone, vraie Chromecast** : version 1.0 du dossier `apk/`, sur un Pixel 8a (Android 17),
+  avec une Chromecast 1re génération remise à zéro : la configuration a marché. Non relevés pendant cet
+  essai : la ligne « Détails » (version de TLS) et la façon dont le téléphone a rejoint le Wi-Fi de la
+  Chromecast.
 - **Émulateur Android 17**, variante d'essai, contre la fausse Chromecast : la configuration complète
   des trois façons (réseau par défaut ; application liée au réseau Wi-Fi ; liste Wi-Fi d'Android, avec
   le Wi-Fi de l'émulateur à la place d'un Wi-Fi de Chromecast, obtenu sans autorisation de position) ;
@@ -145,8 +152,8 @@ L'APK publiée vise toujours 192.168.255.249:8443.
 - Le bouton « Vérifier » a été lancé une fois sur un émulateur dont le réseau atteignait un vrai réseau
   local : il a listé les appareils de diffusion présents. Il n'a pas été essayé avec une Chromecast qui
   vient d'être configurée.
-- **Pas essayé** : un vrai téléphone, une vraie Chromecast, la liste Wi-Fi d'Android avec un vrai
-  réseau « ChromecastXXXX », les variantes des fabricants de téléphones.
+- **Pas essayé** : d'autres vrais téléphones et d'autres versions d'Android sur du vrai matériel, les
+  variantes des fabricants de téléphones, le bouton « Vérifier » juste après une vraie configuration.
 
 ## Captures
 

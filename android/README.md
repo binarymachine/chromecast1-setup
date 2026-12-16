@@ -11,7 +11,8 @@ script of this repository (`../chromecast1_setup.py`), but from a phone. Google 
 **Unofficial, not affiliated with Google.** It uses the local setup interface of the device, which
 is not documented and comes with no guarantee.
 
-**Not tried yet on a real phone or on a real Chromecast.** See [What was tested](#what-was-tested).
+**Tested on a real phone with a real 1st generation Chromecast** (Pixel 8a, Android 17, Chromecast
+factory reset first): the setup worked. See [What was tested](#what-was-tested).
 
 ## Install
 
@@ -69,7 +70,9 @@ it recognizes the Chromecast network by its address (192.168.255.x).
 - TLS 1.2 or 1.3 first; if the handshake fails, a second try with TLS 1.0/1.1 allowed (older devices).
   **Recent Android versions no longer allow TLS 1.0/1.1** (seen on an Android 17 emulator): if a
   Chromecast only spoke TLS 1.0, setting it up would need an older phone (it worked on Android 8.0).
-  It is not known which TLS version the real device uses: the "Details" line will tell.
+  The real Chromecast used for the test was set up from an Android 17 phone, so that device accepts a
+  TLS version recent Android still speaks. Other devices or software versions may differ: the
+  "Details" line shows the version used.
 
 ## Limits
 
@@ -127,6 +130,9 @@ The published APK always aims at 192.168.255.249:8443.
 ## What was tested
 
 - **On the computer**: `tests.sh`, 30 passed, 0 failed.
+- **Real phone, real Chromecast**: version 1.0 from `apk/`, on a Pixel 8a (Android 17), with a 1st
+  generation Chromecast after a factory reset: the setup worked. Not noted during that test: the
+  "Details" line (TLS version), and which way the phone joined the Chromecast's Wi-Fi.
 - **Android 17 emulator**, test build, against the fake Chromecast: the whole setup in the three ways
   (default network; app bound to the Wi-Fi network; Android's Wi-Fi list, using the emulator's own
   Wi-Fi network instead of a Chromecast one, obtained without location permission); the fake device
@@ -135,8 +141,8 @@ The published APK always aims at 192.168.255.249:8443.
 - **Android 8.0 emulator** (English): setup with the Wi-Fi joined by hand, and TLS 1.0 fallback.
 - The "Check" button was run once on an emulator whose network reached a real local network: it listed
   the Cast devices there. It was not tested against a Chromecast just set up.
-- **Not tested**: a real phone, a real Chromecast, Android's Wi-Fi list with a real "ChromecastXXXX"
-  network, phone makers' variations.
+- **Not tested**: other real phones and other Android versions on real hardware, phone makers'
+  variations, the "Check" button right after a real setup.
 
 ## Screenshots
 

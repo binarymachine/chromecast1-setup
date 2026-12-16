@@ -29,8 +29,9 @@ leaves an app, a small standalone configurator should stay available. This is on
 
 The folder [`android/`](android/) holds an Android app ("Revive Cast", « Seconde vie Cast » in French) that
 does the same setup from a phone, with its
-sources and a signed APK (`android/apk/`). So far it has been tested on emulators only, not yet on a
-real phone with a real Chromecast: see [android/README.md](android/README.md).
+sources and a signed APK (`android/apk/`). It was tested on emulators, then on a real phone
+(Pixel 8a, Android 17) with a real 1st generation Chromecast after a factory reset: the setup worked.
+See [android/README.md](android/README.md).
 
 ## What you need
 
