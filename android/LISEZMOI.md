@@ -109,39 +109,18 @@ commande, ni à l'écran. Juste pour essayer : `./build.sh --cle-locale` signe a
 créée dans `build/`. Une APK signée avec une autre clé ne peut pas mettre à jour celle signée avec la
 clé de ce dépôt (et inversement).
 
-## Essais
-
-```
-sh tests.sh        # sur l'ordinateur : « N bons, M mauvais », code de sortie 0 si tout est bon
-```
-
-Il faut un JDK, `python3` et `openssl`. Les essais font tourner la logique de l'application sur
-l'ordinateur (Java, sans classe d'Android) : base64, JSON, liste des réseaux, clé RSA sous ses deux
-formes (PKCS#1 et SubjectPublicKeyInfo) et chiffrement (**déchiffré par la commande `openssl`**,
-indépendamment de l'application), réponses HTTP, épinglage du certificat, et le **dialogue complet**
-avec la fausse Chromecast de `../tests/` (lancée par `tests/fausse_pour_java.py`), y compris un ancien
-appareil qui ne parle que TLS 1.0.
-
-Variante d'essai pour l'émulateur : `./build.sh --essai` donne `build/chromecast1-essai.apk` (autre
-identifiant, jamais publiée). Elle seule peut viser l'ordinateur vu depuis l'émulateur (10.0.2.2) :
-
-```
-python3 -B tests/fausse_pour_java.py /tmp/un-dossier --serveur     # affiche le port
-adb install -r build/chromecast1-essai.apk
-adb shell am start -n fr.stevecolinet.chromecast1.essai/fr.stevecolinet.chromecast1.MainActivity \
-    --es hote 10.0.2.2 --ei port PORT --es reseau defaut      # ou : wifi, fenetre (avec --es prefixe AndroidWifi)
-```
-
-L'APK publiée vise toujours 192.168.255.249:8443.
-
 ## Ce qui a été essayé
 
-- **Sur l'ordinateur** : `tests.sh`, 30 bons, 0 mauvais.
+- **Sur l'ordinateur** : la logique de l'application lancée en Java, sans classe d'Android (base64,
+  JSON, liste des réseaux, clé RSA sous ses deux formes et chiffrement, déchiffré par la commande
+  `openssl` indépendamment de l'application, réponses HTTP, épinglage du certificat, et le dialogue
+  complet avec une fausse Chromecast, y compris un ancien appareil qui ne parle que TLS 1.0) :
+  30 contrôles bons, 0 mauvais.
 - **Vrai téléphone, vraie Chromecast** : version 1.0 du dossier `apk/`, sur un Pixel 8a (Android 17),
   avec une Chromecast 1re génération remise à zéro : la configuration a marché. Non relevés pendant cet
   essai : la ligne « Détails » (version de TLS) et la façon dont le téléphone a rejoint le Wi-Fi de la
   Chromecast.
-- **Émulateur Android 17**, variante d'essai, contre la fausse Chromecast : la configuration complète
+- **Émulateur Android 17**, variante d'essai (`./build.sh --essai`, jamais publiée), contre une fausse Chromecast : la configuration complète
   des trois façons (réseau par défaut ; application liée au réseau Wi-Fi ; liste Wi-Fi d'Android, avec
   le Wi-Fi de l'émulateur à la place d'un Wi-Fi de Chromecast, obtenu sans autorisation de position) ;
   la fausse Chromecast a reçu le bon mot de passe ; capture d'écran bloquée quand le mot de passe est
@@ -173,8 +152,7 @@ Faites sur l'émulateur contre la fausse Chromecast (noms de réseaux inventés)
 | `.../Reseaux.java`, `Json.java`, `Base64Simple.java` | liste des réseaux, JSON, base64 |
 | `.../Verification.java` | vérification facultative (`NsdManager` d'Android) |
 | `app/src/main/res/values/`, `values-fr/` | textes anglais et français |
-| `build.sh`, `tests.sh`, `version.properties` | construction, essais, version |
-| `tests/fausse_pour_java.py` | lance la fausse Chromecast de `../tests/` pour les essais |
+| `build.sh`, `version.properties` | construction, version |
 | `apk/` | APK signée |
 
 Le nom de l'application est dans `app/src/main/res/values*/strings.xml` (`app_name`).

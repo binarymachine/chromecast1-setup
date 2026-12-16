@@ -137,23 +137,13 @@ The password is asked with hidden input. It is never printed, logged or saved.
 - **Tested on a real 1st generation Chromecast**, from a Mac: factory reset, then setup with the
   script; the Chromecast joined the network.
 - **Tested** on a Mac (macOS, Python 3.9, LibreSSL 2.8.3) against a **fake** Chromecast running on
-  the computer (folder `tests/`): 1024 and 2048 bit keys in two formats, passwords with accents or
+  the computer: 1024 and 2048 bit keys in two formats, passwords with accents or
   63 characters long, choice by number and by name, errors, French and English, an old device
   limited to TLS 1.0, the script run in a real terminal. The password received by the fake
   Chromecast is decrypted by the `openssl` command, independently from the script.
 - `--verifier`: tested against fake local announcements, and on a real home network: with the
   Chromecast off, the search finds none (it sees the other cast devices); with it on, it finds it.
 - **Not tested** on a real Windows nor on a real Linux.
-
-## Tests (for developers, Mac or Linux)
-
-```
-sh tests/tester.sh
-```
-
-The `openssl` command is required. Test keys and certificates are created in a temporary folder
-(or the one given by the `ESSAIS_TMP` variable), then deleted. The output ends with
-"N bons, M mauvais" (N passed, M failed). Code comments and test names are in French.
 
 ## About
 

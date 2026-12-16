@@ -18,3 +18,8 @@ mot-de-passe*
 
 # Video et post du projet : dossier de travail local, jamais dans le depot
 Vidéo/
+
+# Essais : outils de travail locaux, hors du depot
+tests/
+android/tests.sh
+android/app/src/test/

@@ -144,7 +144,7 @@ Le mot de passe est demandé en saisie masquée. Il n'est jamais affiché, journ
 - **Essayé sur une vraie Chromecast 1re génération**, depuis un Mac : remise à zéro, puis
   configuration par le script ; la Chromecast a rejoint le réseau.
 - **Essayé** sur un Mac (macOS, Python 3.9, LibreSSL 2.8.3), contre une **fausse** Chromecast
-  lancée sur l'ordinateur (dossier `tests/`) : clés de 1024 et 2048 bits sous deux formes, mots
+  lancée sur l'ordinateur : clés de 1024 et 2048 bits sous deux formes, mots
   de passe avec accents ou de 63 caractères, choix par numéro et par nom, erreurs, français et
   anglais, appareil ancien en TLS 1.0, script lancé dans un vrai terminal. Le mot de passe reçu
   par la fausse Chromecast est déchiffré par la commande `openssl`, indépendamment du script.
@@ -152,16 +152,6 @@ Le mot de passe est demandé en saisie masquée. Il n'est jamais affiché, journ
   Chromecast éteinte, la recherche n'en trouve pas (elle voit les autres appareils de diffusion) ;
   Chromecast allumée, elle la trouve.
 - **Pas essayé** sur un vrai Windows ni sur un vrai Linux.
-
-## Essais (pour les développeurs, Mac ou Linux)
-
-```
-sh tests/tester.sh
-```
-
-Il faut la commande `openssl`. Les clés et certificats d'essai sont créés dans un dossier
-temporaire (ou celui de la variable `ESSAIS_TMP`), puis effacés. Le résultat finit par
-« N bons, M mauvais ».
 
 ## À propos
 
