@@ -2,8 +2,16 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Android : fichiers de construction et cles de signature (jamais dans le depot)
+# Android : fichiers de construction
 android/build/
+
+# Cles de signature, mots de passe et certificats : jamais dans le depot
+keystore/
 *.jks
 *.keystore
 *.p12
+*.pfx
+*.p8
+*.pem
+*.key
+mot-de-passe*
