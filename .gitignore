@@ -15,3 +15,6 @@ keystore/
 *.pem
 *.key
 mot-de-passe*
+
+# Video et post du projet : dossier de travail local, jamais dans le depot
+Vidéo/

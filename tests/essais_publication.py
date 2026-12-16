@@ -23,7 +23,8 @@ MOTIF_POINT_ACCES = re.compile(rb"chromecast[ _-]?\d{4}", re.IGNORECASE)
 # Chemins personnels (dossier d'un compte sur Mac, Linux ou Windows) : jamais dans le depot.
 MOTIF_CHEMIN_PERSONNEL = re.compile(rb"/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|[A-Za-z]:\\Users\\[A-Za-z0-9._-]+")
 # Dossiers qui ne font pas partie de ce qui est publie.
-DOSSIERS_IGNORES = {"__pycache__", ".git", "build"}
+# "Vid\u00e9o" : dossier de travail local (video et post), ecarte par .gitignore, jamais publie.
+DOSSIERS_IGNORES = {"__pycache__", ".git", "build", "Vid\u00e9o"}
 LOCAUX = {"chromecast1_setup", "commun", "fausse_chromecast",
           "essais_script", "essais_verifier", "essais_bout_en_bout", "essais_publication"}
 # Caracteres non ASCII permis dans le script (francais seulement, pas de fleche ni d'emoji).
