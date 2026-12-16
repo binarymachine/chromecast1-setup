@@ -17,7 +17,7 @@ factory reset first): the setup worked. See [What was tested](#what-was-tested).
 ## Install
 
 The signed APK is in [`apk/chromecast1-1.0.apk`](apk/chromecast1-1.0.apk)
-(SHA-256 `c5ed0830a6e0bb5de401251a0a66fedb9e37f7d0a95cdaba77b27e832f7fe039`).
+(SHA-256 `615a013b29ae659750f69ef25764d1a211fc8735ad0f4b3d608b1d6796f023d4`).
 Android 5.0 or later. Android asks to allow installing apps from this source; Google Play Protect
 may also show a warning for an app that does not come from the Play Store.
 

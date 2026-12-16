@@ -16,7 +16,7 @@ Chromecast remise à zéro avant) : la configuration a marché. Voir
 ## Installer
 
 L'APK signée est dans [`apk/chromecast1-1.0.apk`](apk/chromecast1-1.0.apk)
-(SHA-256 `c5ed0830a6e0bb5de401251a0a66fedb9e37f7d0a95cdaba77b27e832f7fe039`).
+(SHA-256 `615a013b29ae659750f69ef25764d1a211fc8735ad0f4b3d608b1d6796f023d4`).
 Android 5.0 ou plus récent. Android demande d'autoriser l'installation depuis cette source ;
 Google Play Protect peut aussi afficher un avertissement pour une application qui ne vient pas du
 Play Store.
